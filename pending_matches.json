@@ -71,14 +71,6 @@
         "team2_odds": "1.15",
         "status": "pending"
     },
-    "793777": {
-        "url": "https://www.vlr.gg/793777/unsettled-resentment-vs-any-questions-gaming-china-national-tournament-season-7-pro-qualifier-gf",
-        "team1": "Unsettled Resentment",
-        "team2": "Any Questions Gaming",
-        "team1_odds": "2.49",
-        "team2_odds": "1.46",
-        "status": "pending"
-    },
     "792046": {
         "url": "https://www.vlr.gg/792046/s-tem-velho-vs-fluxo-w7m-vct-2027-america-kickoff-brazil-qualifier-playoffs-lr1",
         "team1": "S\u00d3 TEM VELHO",
@@ -87,52 +79,12 @@
         "team2_odds": "1.35",
         "status": "pending"
     },
-    "795388": {
-        "url": "https://www.vlr.gg/795388/cgn-esports-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-2-1",
-        "team1": "CGN Esports",
-        "team2": "F9 EICAR",
-        "team1_odds": "1.40",
-        "team2_odds": "2.72",
-        "status": "pending"
-    },
-    "795389": {
-        "url": "https://www.vlr.gg/795389/bar-a-esports-vs-joblife-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-2-1",
-        "team1": "Bar\u00e7a eSports",
-        "team2": "Joblife",
-        "team1_odds": "1.78",
-        "team2_odds": "1.93",
-        "status": "pending"
-    },
-    "795390": {
-        "url": "https://www.vlr.gg/795390/ucam-esports-club-vs-wip-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-2-1",
-        "team1": "UCAM Esports Club",
-        "team2": "WIP Esports",
-        "team1_odds": "1.65",
-        "team2_odds": "2.10",
-        "status": "pending"
-    },
-    "795391": {
-        "url": "https://www.vlr.gg/795391/mir-vs-pixel-lumina-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
-        "team1": "MIR",
-        "team2": "Pixel Lumina",
-        "team1_odds": "2.16",
-        "team2_odds": "1.61",
-        "status": "pending"
-    },
     "795392": {
         "url": "https://www.vlr.gg/795392/enterprise-esports-vs-giantx-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
         "team1": "Enterprise Esports",
         "team2": "GIANTX",
         "team1_odds": "1.68",
         "team2_odds": "2.03",
-        "status": "pending"
-    },
-    "795393": {
-        "url": "https://www.vlr.gg/795393/mandatory-vs-la-masia-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
-        "team1": "Mandatory",
-        "team2": "La Masia",
-        "team1_odds": "1.21",
-        "team2_odds": "4.10",
         "status": "pending"
     },
     "792047": {
@@ -149,6 +101,38 @@
         "team2": "MeatZn",
         "team1_odds": "1.45",
         "team2_odds": "2.45",
+        "status": "pending"
+    },
+    "793636": {
+        "url": "https://www.vlr.gg/793636/misa-esports-vs-fire-flux-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-elim-a",
+        "team1": "Misa Esports",
+        "team2": "Fire Flux Esports",
+        "team1_odds": "3.95",
+        "team2_odds": "1.21",
+        "status": "pending"
+    },
+    "793641": {
+        "url": "https://www.vlr.gg/793641/team-apanthe-vs-be-ikta-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-elim-b",
+        "team1": "team apanthe",
+        "team2": "Be\u015fikta\u015f Esports",
+        "team1_odds": "2.56",
+        "team2_odds": "1.45",
+        "status": "pending"
+    },
+    "792048": {
+        "url": "https://www.vlr.gg/792048/next-vs-elevate-vct-2027-america-kickoff-brazil-qualifier-playoffs-ubsf",
+        "team1": "Next",
+        "team2": "ELEVATE",
+        "team1_odds": "2.50",
+        "team2_odds": "1.48",
+        "status": "pending"
+    },
+    "792049": {
+        "url": "https://www.vlr.gg/792049/team-solid-vs-2game-esports-vct-2027-america-kickoff-brazil-qualifier-playoffs-ubsf",
+        "team1": "Team Solid",
+        "team2": "2Game Esports",
+        "team1_odds": "1.74",
+        "team2_odds": "1.92",
         "status": "pending"
     }
 }
