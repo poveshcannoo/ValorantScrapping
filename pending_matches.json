@@ -47,22 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "793637": {
-        "url": "https://www.vlr.gg/793637/trigon-titans-vs-fire-flux-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-decider-a",
-        "team1": "Trigon Titans",
-        "team2": "Fire Flux Esports",
-        "team1_odds": "2.65",
-        "team2_odds": "1.41",
-        "status": "pending"
-    },
-    "793642": {
-        "url": "https://www.vlr.gg/793642/pcific-esports-vs-be-ikta-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-decider-b",
-        "team1": "PCIFIC Esports",
-        "team2": "Be\u015fikta\u015f Esports",
-        "team1_odds": "3.09",
-        "team2_odds": "1.31",
-        "status": "pending"
-    },
     "795637": {
         "url": "https://www.vlr.gg/795637/varrel-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
         "team1": "VARREL",
@@ -87,30 +71,6 @@
         "team2_odds": "2.52",
         "status": "pending"
     },
-    "795635": {
-        "url": "https://www.vlr.gg/795635/nongshim-redforce-vs-for-you-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
-        "team1": "Nongshim RedForce",
-        "team2": "For You",
-        "team1_odds": "1.02",
-        "team2_odds": "11.00",
-        "status": "pending"
-    },
-    "794605": {
-        "url": "https://www.vlr.gg/794605/mc3d-esports-vs-oasis-gaming-vct-2027-pacific-kickoff-southeast-asia-qualifier-1-lbf",
-        "team1": "MC3D Esports",
-        "team2": "Oasis Gaming",
-        "team1_odds": "2.33",
-        "team2_odds": "1.51",
-        "status": "pending"
-    },
-    "795472": {
-        "url": "https://www.vlr.gg/795472/godx-vs-mf-team-vct-2027-pacific-kickoff-thailand-qualifier-1-lbf",
-        "team1": "GODX",
-        "team2": "MF TEAM",
-        "team1_odds": "1.26",
-        "team2_odds": "3.38",
-        "status": "pending"
-    },
     "795638": {
         "url": "https://www.vlr.gg/795638/kiwoom-drx-vs-30-attack-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
         "team1": "KIWOOM DRX",
@@ -125,6 +85,30 @@
         "team2": "Wildcard",
         "team1_odds": "1.38",
         "team2_odds": "2.92",
+        "status": "pending"
+    },
+    "795639": {
+        "url": "https://www.vlr.gg/795639/nongshim-redforce-vs-not-outdone-anywhere-vct-2027-pacific-kickoff-korea-qualifier-ubsf",
+        "team1": "Nongshim RedForce",
+        "team2": "Not Outdone Anywhere",
+        "team1_odds": "1.07",
+        "team2_odds": "7.00",
+        "status": "pending"
+    },
+    "793738": {
+        "url": "https://www.vlr.gg/793738/shopify-rebellion-black-vs-counterfeit-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
+        "team1": "Shopify Rebellion Black",
+        "team2": "counterfeit",
+        "team1_odds": "1.32",
+        "team2_odds": "3.16",
+        "status": "pending"
+    },
+    "795960": {
+        "url": "https://www.vlr.gg/795960/detonation-focusme-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
+        "team1": "DetonatioN FocusMe",
+        "team2": "Murash Gaming",
+        "team1_odds": "1.20",
+        "team2_odds": "3.99",
         "status": "pending"
     }
 }
