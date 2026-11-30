@@ -47,14 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "792049": {
-        "url": "https://www.vlr.gg/792049/team-solid-vs-2game-esports-vct-2027-america-kickoff-brazil-qualifier-playoffs-ubsf",
-        "team1": "Team Solid",
-        "team2": "2Game Esports",
-        "team1_odds": "1.74",
-        "team2_odds": "1.92",
-        "status": "pending"
-    },
     "793637": {
         "url": "https://www.vlr.gg/793637/trigon-titans-vs-fire-flux-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-decider-a",
         "team1": "Trigon Titans",
@@ -93,6 +85,46 @@
         "team2": "Oafs",
         "team1_odds": "1.49",
         "team2_odds": "2.52",
+        "status": "pending"
+    },
+    "795635": {
+        "url": "https://www.vlr.gg/795635/nongshim-redforce-vs-for-you-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
+        "team1": "Nongshim RedForce",
+        "team2": "For You",
+        "team1_odds": "1.02",
+        "team2_odds": "11.00",
+        "status": "pending"
+    },
+    "794605": {
+        "url": "https://www.vlr.gg/794605/mc3d-esports-vs-oasis-gaming-vct-2027-pacific-kickoff-southeast-asia-qualifier-1-lbf",
+        "team1": "MC3D Esports",
+        "team2": "Oasis Gaming",
+        "team1_odds": "2.33",
+        "team2_odds": "1.51",
+        "status": "pending"
+    },
+    "795472": {
+        "url": "https://www.vlr.gg/795472/godx-vs-mf-team-vct-2027-pacific-kickoff-thailand-qualifier-1-lbf",
+        "team1": "GODX",
+        "team2": "MF TEAM",
+        "team1_odds": "1.26",
+        "team2_odds": "3.38",
+        "status": "pending"
+    },
+    "795638": {
+        "url": "https://www.vlr.gg/795638/kiwoom-drx-vs-30-attack-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
+        "team1": "KIWOOM DRX",
+        "team2": "30 Attack",
+        "team1_odds": "1.20",
+        "team2_odds": "4.08",
+        "status": "pending"
+    },
+    "793737": {
+        "url": "https://www.vlr.gg/793737/envy-vs-wildcard-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
+        "team1": "ENVY",
+        "team2": "Wildcard",
+        "team1_odds": "1.38",
+        "team2_odds": "2.92",
         "status": "pending"
     }
 }
