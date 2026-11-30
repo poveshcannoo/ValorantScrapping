@@ -47,38 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "794841": {
-        "url": "https://www.vlr.gg/794841/el-legado-vs-arg-mix-vct-2027-america-kickoff-latam-south-qualifier-playoffs-ubsf",
-        "team1": "EL LEGADO",
-        "team2": "ARG.MIX",
-        "team1_odds": "1.31",
-        "team2_odds": "2.97",
-        "status": "pending"
-    },
-    "794842": {
-        "url": "https://www.vlr.gg/794842/university-war-vs-9z-globant-vct-2027-america-kickoff-latam-south-qualifier-playoffs-ubsf",
-        "team1": "University War",
-        "team2": "9z Globant",
-        "team1_odds": "4.49",
-        "team2_odds": "1.15",
-        "status": "pending"
-    },
-    "793641": {
-        "url": "https://www.vlr.gg/793641/team-apanthe-vs-be-ikta-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-elim-b",
-        "team1": "team apanthe",
-        "team2": "Be\u015fikta\u015f Esports",
-        "team1_odds": "2.56",
-        "team2_odds": "1.45",
-        "status": "pending"
-    },
-    "792048": {
-        "url": "https://www.vlr.gg/792048/next-vs-elevate-vct-2027-america-kickoff-brazil-qualifier-playoffs-ubsf",
-        "team1": "Next",
-        "team2": "ELEVATE",
-        "team1_odds": "2.50",
-        "team2_odds": "1.48",
-        "status": "pending"
-    },
     "792049": {
         "url": "https://www.vlr.gg/792049/team-solid-vs-2game-esports-vct-2027-america-kickoff-brazil-qualifier-playoffs-ubsf",
         "team1": "Team Solid",
@@ -87,36 +55,44 @@
         "team2_odds": "1.92",
         "status": "pending"
     },
-    "795584": {
-        "url": "https://www.vlr.gg/795584/mandatory-vs-enterprise-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r5-2-2",
-        "team1": "Mandatory",
-        "team2": "Enterprise Esports",
-        "team1_odds": "1.82",
-        "team2_odds": "1.86",
-        "status": "pending"
-    },
-    "795586": {
-        "url": "https://www.vlr.gg/795586/wip-esports-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r5-2-2",
-        "team1": "WIP Esports",
-        "team2": "F9 EICAR",
-        "team1_odds": "1.61",
-        "team2_odds": "2.14",
-        "status": "pending"
-    },
-    "795585": {
-        "url": "https://www.vlr.gg/795585/joblife-vs-mir-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r5-2-2",
-        "team1": "Joblife",
-        "team2": "MIR",
-        "team1_odds": "1.26",
-        "team2_odds": "3.39",
-        "status": "pending"
-    },
     "793637": {
         "url": "https://www.vlr.gg/793637/trigon-titans-vs-fire-flux-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-decider-a",
         "team1": "Trigon Titans",
         "team2": "Fire Flux Esports",
         "team1_odds": "2.65",
         "team2_odds": "1.41",
+        "status": "pending"
+    },
+    "793642": {
+        "url": "https://www.vlr.gg/793642/pcific-esports-vs-be-ikta-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-decider-b",
+        "team1": "PCIFIC Esports",
+        "team2": "Be\u015fikta\u015f Esports",
+        "team1_odds": "3.09",
+        "team2_odds": "1.31",
+        "status": "pending"
+    },
+    "795637": {
+        "url": "https://www.vlr.gg/795637/varrel-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
+        "team1": "VARREL",
+        "team2": "Dplus Esports",
+        "team1_odds": "1.53",
+        "team2_odds": "2.34",
+        "status": "pending"
+    },
+    "793735": {
+        "url": "https://www.vlr.gg/793735/cloud9-vs-qor-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
+        "team1": "Cloud9",
+        "team2": "QoR",
+        "team1_odds": "1.18",
+        "team2_odds": "4.50",
+        "status": "pending"
+    },
+    "793736": {
+        "url": "https://www.vlr.gg/793736/yfp-vs-oafs-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
+        "team1": "YFP",
+        "team2": "Oafs",
+        "team1_odds": "1.49",
+        "team2_odds": "2.52",
         "status": "pending"
     }
 }
