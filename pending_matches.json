@@ -47,14 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "795637": {
-        "url": "https://www.vlr.gg/795637/varrel-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
-        "team1": "VARREL",
-        "team2": "Dplus Esports",
-        "team1_odds": "1.53",
-        "team2_odds": "2.34",
-        "status": "pending"
-    },
     "793735": {
         "url": "https://www.vlr.gg/793735/cloud9-vs-qor-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
         "team1": "Cloud9",
@@ -109,6 +101,46 @@
         "team2": "Murash Gaming",
         "team1_odds": "1.20",
         "team2_odds": "3.99",
+        "status": "pending"
+    },
+    "795959": {
+        "url": "https://www.vlr.gg/795959/amenochihare-vs-reject-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
+        "team1": "amenochihare",
+        "team2": "REJECT",
+        "team1_odds": "4.14",
+        "team2_odds": "1.19",
+        "status": "pending"
+    },
+    "795643": {
+        "url": "https://www.vlr.gg/795643/for-you-vs-tobe-gaming-vct-2027-pacific-kickoff-korea-qualifier-lr1",
+        "team1": "For You",
+        "team2": "ToBe Gaming",
+        "team1_odds": "2.80",
+        "team2_odds": "1.38",
+        "status": "pending"
+    },
+    "795961": {
+        "url": "https://www.vlr.gg/795961/qt-dig-vs-lft-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
+        "team1": "QT DIG\u221e",
+        "team2": "LFT",
+        "team1_odds": "1.60",
+        "team2_odds": "2.21",
+        "status": "pending"
+    },
+    "795962": {
+        "url": "https://www.vlr.gg/795962/fennel-vs-scarz-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
+        "team1": "FENNEL",
+        "team2": "SCARZ",
+        "team1_odds": "1.40",
+        "team2_odds": "2.82",
+        "status": "pending"
+    },
+    "795817": {
+        "url": "https://www.vlr.gg/795817/eintracht-frankfurt-vs-mandatory-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-a",
+        "team1": "Eintracht Frankfurt",
+        "team2": "Mandatory",
+        "team1_odds": "1.77",
+        "team2_odds": "1.92",
         "status": "pending"
     }
 }
