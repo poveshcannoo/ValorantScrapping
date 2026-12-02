@@ -47,54 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "793735": {
-        "url": "https://www.vlr.gg/793735/cloud9-vs-qor-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
-        "team1": "Cloud9",
-        "team2": "QoR",
-        "team1_odds": "1.18",
-        "team2_odds": "4.50",
-        "status": "pending"
-    },
-    "793736": {
-        "url": "https://www.vlr.gg/793736/yfp-vs-oafs-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
-        "team1": "YFP",
-        "team2": "Oafs",
-        "team1_odds": "1.49",
-        "team2_odds": "2.52",
-        "status": "pending"
-    },
-    "795638": {
-        "url": "https://www.vlr.gg/795638/kiwoom-drx-vs-30-attack-vct-2027-pacific-kickoff-korea-qualifier-ubqf",
-        "team1": "KIWOOM DRX",
-        "team2": "30 Attack",
-        "team1_odds": "1.20",
-        "team2_odds": "4.08",
-        "status": "pending"
-    },
-    "793737": {
-        "url": "https://www.vlr.gg/793737/envy-vs-wildcard-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
-        "team1": "ENVY",
-        "team2": "Wildcard",
-        "team1_odds": "1.38",
-        "team2_odds": "2.92",
-        "status": "pending"
-    },
-    "795639": {
-        "url": "https://www.vlr.gg/795639/nongshim-redforce-vs-not-outdone-anywhere-vct-2027-pacific-kickoff-korea-qualifier-ubsf",
-        "team1": "Nongshim RedForce",
-        "team2": "Not Outdone Anywhere",
-        "team1_odds": "1.07",
-        "team2_odds": "7.00",
-        "status": "pending"
-    },
-    "793738": {
-        "url": "https://www.vlr.gg/793738/shopify-rebellion-black-vs-counterfeit-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
-        "team1": "Shopify Rebellion Black",
-        "team2": "counterfeit",
-        "team1_odds": "1.32",
-        "team2_odds": "3.16",
-        "status": "pending"
-    },
     "795960": {
         "url": "https://www.vlr.gg/795960/detonation-focusme-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
         "team1": "DetonatioN FocusMe",
@@ -141,6 +93,78 @@
         "team2": "Mandatory",
         "team1_odds": "1.77",
         "team2_odds": "1.92",
+        "status": "pending"
+    },
+    "796765": {
+        "url": "https://www.vlr.gg/796765/victory-no-limits-gaming-vs-any-questions-gaming-china-national-tournament-season-7-finals-r3-2-0",
+        "team1": "Victory No Limits Gaming",
+        "team2": "Any Questions Gaming",
+        "team1_odds": "3.07",
+        "team2_odds": "1.33",
+        "status": "pending"
+    },
+    "796766": {
+        "url": "https://www.vlr.gg/796766/unsettled-resentment-vs-a-team-china-national-tournament-season-7-finals-r3-2-0",
+        "team1": "Unsettled Resentment",
+        "team2": "A Team",
+        "team1_odds": "1.86",
+        "team2_odds": "1.85",
+        "status": "pending"
+    },
+    "795644": {
+        "url": "https://www.vlr.gg/795644/dplus-esports-vs-30-attack-vct-2027-pacific-kickoff-korea-qualifier-lr1",
+        "team1": "Dplus Esports",
+        "team2": "30 Attack",
+        "team1_odds": "1.41",
+        "team2_odds": "2.86",
+        "status": "pending"
+    },
+    "793739": {
+        "url": "https://www.vlr.gg/793739/cloud9-vs-yfp-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubsf",
+        "team1": "Cloud9",
+        "team2": "YFP",
+        "team1_odds": "1.70",
+        "team2_odds": "2.04",
+        "status": "pending"
+    },
+    "793743": {
+        "url": "https://www.vlr.gg/793743/qor-vs-oafs-vct-2027-america-kickoff-north-america-qualifier-playoffs-lr1",
+        "team1": "QoR",
+        "team2": "Oafs",
+        "team1_odds": "3.51",
+        "team2_odds": "1.26",
+        "status": "pending"
+    },
+    "795821": {
+        "url": "https://www.vlr.gg/795821/natus-vincere-junior-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-b",
+        "team1": "Natus Vincere Junior",
+        "team2": "F9 EICAR",
+        "team1_odds": "1.54",
+        "team2_odds": "2.32",
+        "status": "pending"
+    },
+    "795818": {
+        "url": "https://www.vlr.gg/795818/mir-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-a",
+        "team1": "MIR",
+        "team2": "CGN Esports",
+        "team1_odds": "3.87",
+        "team2_odds": "1.20",
+        "status": "pending"
+    },
+    "795822": {
+        "url": "https://www.vlr.gg/795822/ucam-esports-club-vs-bar-a-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-b",
+        "team1": "UCAM Esports Club",
+        "team2": "Bar\u00e7a eSports",
+        "team1_odds": "2.54",
+        "team2_odds": "1.48",
+        "status": "pending"
+    },
+    "792050": {
+        "url": "https://www.vlr.gg/792050/team-solid-vs-fluxo-w7m-vct-2027-america-kickoff-brazil-qualifier-playoffs-lr2",
+        "team1": "Team Solid",
+        "team2": "Fluxo W7M",
+        "team1_odds": "1.57",
+        "team2_odds": "2.20",
         "status": "pending"
     }
 }
