@@ -47,38 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "795967": {
-        "url": "https://www.vlr.gg/795967/amenochihare-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr1",
-        "team1": "amenochihare",
-        "team2": "DetonatioN FocusMe",
-        "team1_odds": "3.90",
-        "team2_odds": "1.23",
-        "status": "pending"
-    },
-    "795641": {
-        "url": "https://www.vlr.gg/795641/nongshim-redforce-vs-varrel-vct-2027-pacific-kickoff-korea-qualifier-ubf",
-        "team1": "Nongshim RedForce",
-        "team2": "VARREL",
-        "team1_odds": "1.58",
-        "team2_odds": "2.26",
-        "status": "pending"
-    },
-    "795647": {
-        "url": "https://www.vlr.gg/795647/kiwoom-drx-vs-not-outdone-anywhere-vct-2027-pacific-kickoff-korea-qualifier-lr3",
-        "team1": "KIWOOM DRX",
-        "team2": "Not Outdone Anywhere",
-        "team1_odds": "1.87",
-        "team2_odds": "1.87",
-        "status": "pending"
-    },
-    "795968": {
-        "url": "https://www.vlr.gg/795968/lft-vs-fennel-vct-2027-pacific-kickoff-japan-qualifier-lr1",
-        "team1": "LFT",
-        "team2": "FENNEL",
-        "team1_odds": "2.01",
-        "team2_odds": "1.71",
-        "status": "pending"
-    },
     "794137": {
         "url": "https://www.vlr.gg/794137/eternal-fire-vs-pcific-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-lbf",
         "team1": "Eternal Fire",
@@ -141,6 +109,30 @@
         "team2": "Murash Gaming",
         "team1_odds": "1.98",
         "team2_odds": "1.75",
+        "status": "pending"
+    },
+    "795648": {
+        "url": "https://www.vlr.gg/795648/varrel-vs-not-outdone-anywhere-vct-2027-pacific-kickoff-korea-qualifier-lbf",
+        "team1": "VARREL",
+        "team2": "Not Outdone Anywhere",
+        "team1_odds": "1.28",
+        "team2_odds": "3.36",
+        "status": "pending"
+    },
+    "795964": {
+        "url": "https://www.vlr.gg/795964/qt-dig-vs-scarz-vct-2027-pacific-kickoff-japan-qualifier-ubsf",
+        "team1": "QT DIG\u221e",
+        "team2": "SCARZ",
+        "team1_odds": "1.47",
+        "team2_odds": "2.56",
+        "status": "pending"
+    },
+    "795819": {
+        "url": "https://www.vlr.gg/795819/mandatory-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-gf-a",
+        "team1": "Mandatory",
+        "team2": "CGN Esports",
+        "team1_odds": "1.91",
+        "team2_odds": "1.83",
         "status": "pending"
     }
 }
