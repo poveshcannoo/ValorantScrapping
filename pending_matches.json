@@ -47,38 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "792052": {
-        "url": "https://www.vlr.gg/792052/elevate-vs-2game-esports-vct-2027-america-kickoff-brazil-qualifier-playoffs-ubf",
-        "team1": "ELEVATE",
-        "team2": "2Game Esports",
-        "team1_odds": "2.85",
-        "team2_odds": "1.35",
-        "status": "pending"
-    },
-    "793741": {
-        "url": "https://www.vlr.gg/793741/yfp-vs-envy-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubf",
-        "team1": "YFP",
-        "team2": "ENVY",
-        "team1_odds": "2.22",
-        "team2_odds": "1.60",
-        "status": "pending"
-    },
-    "794184": {
-        "url": "https://www.vlr.gg/794184/contra-vs-chivas-esports-vct-2027-america-kickoff-latam-north-qualifier-playoffs-lr1",
-        "team1": "Contra",
-        "team2": "Chivas Esports",
-        "team1_odds": "1.66",
-        "team2_odds": "2.06",
-        "status": "pending"
-    },
-    "792053": {
-        "url": "https://www.vlr.gg/792053/team-solid-vs-mafiosos-vct-2027-america-kickoff-brazil-qualifier-playoffs-lr3",
-        "team1": "Team Solid",
-        "team2": "Mafiosos",
-        "team1_odds": "1.21",
-        "team2_odds": "3.70",
-        "status": "pending"
-    },
     "793747": {
         "url": "https://www.vlr.gg/793747/oafs-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-lr3",
         "team1": "Oafs",
@@ -133,6 +101,14 @@
         "team2": "EDward Gaming",
         "team1_odds": "1.39",
         "team2_odds": "2.70",
+        "status": "pending"
+    },
+    "796706": {
+        "url": "https://www.vlr.gg/796706/xoxo-01-vs-godx-vct-2027-pacific-kickoff-thailand-qualifier-2-lbf",
+        "team1": "XOXO-01",
+        "team2": "GODX",
+        "team1_odds": "3.23",
+        "team2_odds": "1.27",
         "status": "pending"
     }
 }
