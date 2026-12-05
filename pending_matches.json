@@ -47,38 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "793747": {
-        "url": "https://www.vlr.gg/793747/oafs-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-lr3",
-        "team1": "Oafs",
-        "team2": "Shopify Rebellion Black",
-        "team1_odds": "3.19",
-        "team2_odds": "1.30",
-        "status": "pending"
-    },
-    "795963": {
-        "url": "https://www.vlr.gg/795963/reject-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-ubsf",
-        "team1": "REJECT",
-        "team2": "Murash Gaming",
-        "team1_odds": "1.98",
-        "team2_odds": "1.75",
-        "status": "pending"
-    },
-    "795648": {
-        "url": "https://www.vlr.gg/795648/varrel-vs-not-outdone-anywhere-vct-2027-pacific-kickoff-korea-qualifier-lbf",
-        "team1": "VARREL",
-        "team2": "Not Outdone Anywhere",
-        "team1_odds": "1.28",
-        "team2_odds": "3.36",
-        "status": "pending"
-    },
-    "795964": {
-        "url": "https://www.vlr.gg/795964/qt-dig-vs-scarz-vct-2027-pacific-kickoff-japan-qualifier-ubsf",
-        "team1": "QT DIG\u221e",
-        "team2": "SCARZ",
-        "team1_odds": "1.47",
-        "team2_odds": "2.56",
-        "status": "pending"
-    },
     "795819": {
         "url": "https://www.vlr.gg/795819/mandatory-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-gf-a",
         "team1": "Mandatory",
@@ -87,28 +55,68 @@
         "team2_odds": "1.83",
         "status": "pending"
     },
-    "797264": {
-        "url": "https://www.vlr.gg/797264/dragon-ranger-gaming-vs-fnatic-shanghai-esports-masters-2026-playoffs-sf",
-        "team1": "Dragon Ranger Gaming",
-        "team2": "FNATIC",
-        "team1_odds": "2.84",
-        "team2_odds": "1.39",
+    "792054": {
+        "url": "https://www.vlr.gg/792054/elevate-vs-mafiosos-vct-2027-america-kickoff-brazil-qualifier-playoffs-lbf",
+        "team1": "ELEVATE",
+        "team2": "Mafiosos",
+        "team1_odds": "1.66",
+        "team2_odds": "2.04",
         "status": "pending"
     },
-    "797265": {
-        "url": "https://www.vlr.gg/797265/bilibili-gaming-vs-edward-gaming-shanghai-esports-masters-2026-playoffs-sf",
-        "team1": "Bilibili Gaming",
-        "team2": "EDward Gaming",
-        "team1_odds": "1.39",
-        "team2_odds": "2.70",
+    "793748": {
+        "url": "https://www.vlr.gg/793748/envy-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-lbf",
+        "team1": "ENVY",
+        "team2": "Shopify Rebellion Black",
+        "team1_odds": "2.23",
+        "team2_odds": "1.58",
         "status": "pending"
     },
-    "796706": {
-        "url": "https://www.vlr.gg/796706/xoxo-01-vs-godx-vct-2027-pacific-kickoff-thailand-qualifier-2-lbf",
-        "team1": "XOXO-01",
-        "team2": "GODX",
-        "team1_odds": "3.23",
-        "team2_odds": "1.27",
+    "794846": {
+        "url": "https://www.vlr.gg/794846/university-war-vs-el-legado-vct-2027-america-kickoff-latam-south-qualifier-playoffs-lbf",
+        "team1": "University War",
+        "team2": "EL LEGADO",
+        "team1_odds": "2.92",
+        "team2_odds": "1.34",
+        "status": "pending"
+    },
+    "795969": {
+        "url": "https://www.vlr.gg/795969/scarz-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr2",
+        "team1": "SCARZ",
+        "team2": "DetonatioN FocusMe",
+        "team1_odds": "2.22",
+        "team2_odds": "1.58",
+        "status": "pending"
+    },
+    "795970": {
+        "url": "https://www.vlr.gg/795970/reject-vs-fennel-vct-2027-pacific-kickoff-japan-qualifier-lr2",
+        "team1": "REJECT",
+        "team2": "FENNEL",
+        "team1_odds": "1.40",
+        "team2_odds": "2.71",
+        "status": "pending"
+    },
+    "795642": {
+        "url": "https://www.vlr.gg/795642/nongshim-redforce-vs-varrel-vct-2027-pacific-kickoff-korea-qualifier-gf",
+        "team1": "Nongshim RedForce",
+        "team2": "VARREL",
+        "team1_odds": "1.38",
+        "team2_odds": "2.78",
+        "status": "pending"
+    },
+    "794135": {
+        "url": "https://www.vlr.gg/794135/galatasaray-esports-vs-eternal-fire-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-gf",
+        "team1": "Galatasaray Esports",
+        "team2": "Eternal Fire",
+        "team1_odds": "2.06",
+        "team2_odds": "1.71",
+        "status": "pending"
+    },
+    "795965": {
+        "url": "https://www.vlr.gg/795965/murash-gaming-vs-qt-dig-vct-2027-pacific-kickoff-japan-qualifier-ubf",
+        "team1": "Murash Gaming",
+        "team2": "QT DIG\u221e",
+        "team1_odds": "2.39",
+        "team2_odds": "1.50",
         "status": "pending"
     }
 }
