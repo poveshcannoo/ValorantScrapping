@@ -47,14 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "795819": {
-        "url": "https://www.vlr.gg/795819/mandatory-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-gf-a",
-        "team1": "Mandatory",
-        "team2": "CGN Esports",
-        "team1_odds": "1.91",
-        "team2_odds": "1.83",
-        "status": "pending"
-    },
     "792054": {
         "url": "https://www.vlr.gg/792054/elevate-vs-mafiosos-vct-2027-america-kickoff-brazil-qualifier-playoffs-lbf",
         "team1": "ELEVATE",
@@ -117,6 +109,30 @@
         "team2": "QT DIG\u221e",
         "team1_odds": "2.39",
         "team2_odds": "1.50",
+        "status": "pending"
+    },
+    "792551": {
+        "url": "https://www.vlr.gg/792551/mix-my-miks-vs-no-org-no-problem-vct-2027-emea-kickoff-mena-qualifier-playoffs-gf",
+        "team1": "Mix My Miks",
+        "team2": "No Org No Problem",
+        "team1_odds": "1.98",
+        "team2_odds": "1.74",
+        "status": "pending"
+    },
+    "797688": {
+        "url": "https://www.vlr.gg/797688/any-questions-gaming-vs-unsettled-resentment-china-national-tournament-season-7-finals-sf",
+        "team1": "Any Questions Gaming",
+        "team2": "Unsettled Resentment",
+        "team1_odds": "1.37",
+        "team2_odds": "2.79",
+        "status": "pending"
+    },
+    "797689": {
+        "url": "https://www.vlr.gg/797689/a-team-vs-victory-no-limits-gaming-china-national-tournament-season-7-finals-sf",
+        "team1": "A Team",
+        "team2": "Victory No Limits Gaming",
+        "team1_odds": "1.71",
+        "team2_odds": "1.99",
         "status": "pending"
     }
 }
