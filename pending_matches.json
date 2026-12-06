@@ -47,30 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "793748": {
-        "url": "https://www.vlr.gg/793748/envy-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-lbf",
-        "team1": "ENVY",
-        "team2": "Shopify Rebellion Black",
-        "team1_odds": "2.23",
-        "team2_odds": "1.58",
-        "status": "pending"
-    },
-    "795969": {
-        "url": "https://www.vlr.gg/795969/scarz-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr2",
-        "team1": "SCARZ",
-        "team2": "DetonatioN FocusMe",
-        "team1_odds": "2.22",
-        "team2_odds": "1.58",
-        "status": "pending"
-    },
-    "795970": {
-        "url": "https://www.vlr.gg/795970/reject-vs-fennel-vct-2027-pacific-kickoff-japan-qualifier-lr2",
-        "team1": "REJECT",
-        "team2": "FENNEL",
-        "team1_odds": "1.40",
-        "team2_odds": "2.71",
-        "status": "pending"
-    },
     "795642": {
         "url": "https://www.vlr.gg/795642/nongshim-redforce-vs-varrel-vct-2027-pacific-kickoff-korea-qualifier-gf",
         "team1": "Nongshim RedForce",
@@ -125,6 +101,46 @@
         "team2": "Bilibili Gaming",
         "team1_odds": "1.46",
         "team2_odds": "2.56",
+        "status": "pending"
+    },
+    "792055": {
+        "url": "https://www.vlr.gg/792055/2game-esports-vs-elevate-vct-2027-america-kickoff-brazil-qualifier-playoffs-gf",
+        "team1": "2Game Esports",
+        "team2": "ELEVATE",
+        "team1_odds": "1.20",
+        "team2_odds": "3.79",
+        "status": "pending"
+    },
+    "793742": {
+        "url": "https://www.vlr.gg/793742/yfp-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-gf",
+        "team1": "YFP",
+        "team2": "Shopify Rebellion Black",
+        "team1_odds": "2.04",
+        "team2_odds": "1.70",
+        "status": "pending"
+    },
+    "794844": {
+        "url": "https://www.vlr.gg/794844/9z-globant-vs-el-legado-vct-2027-america-kickoff-latam-south-qualifier-playoffs-gf",
+        "team1": "9z Globant",
+        "team2": "EL LEGADO",
+        "team1_odds": "1.45",
+        "team2_odds": "2.46",
+        "status": "pending"
+    },
+    "798083": {
+        "url": "https://www.vlr.gg/798083/boom-team-secret-vs-xipto-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
+        "team1": "BOOM Team Secret",
+        "team2": "Xipto Esports",
+        "team1_odds": "1.22",
+        "team2_odds": "3.76",
+        "status": "pending"
+    },
+    "798084": {
+        "url": "https://www.vlr.gg/798084/godx-vs-oasis-gaming-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
+        "team1": "GODX",
+        "team2": "Oasis Gaming",
+        "team1_odds": "2.10",
+        "team2_odds": "1.65",
         "status": "pending"
     }
 }
