@@ -47,22 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "795642": {
-        "url": "https://www.vlr.gg/795642/nongshim-redforce-vs-varrel-vct-2027-pacific-kickoff-korea-qualifier-gf",
-        "team1": "Nongshim RedForce",
-        "team2": "VARREL",
-        "team1_odds": "1.38",
-        "team2_odds": "2.78",
-        "status": "pending"
-    },
-    "794135": {
-        "url": "https://www.vlr.gg/794135/galatasaray-esports-vs-eternal-fire-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-gf",
-        "team1": "Galatasaray Esports",
-        "team2": "Eternal Fire",
-        "team1_odds": "2.06",
-        "team2_odds": "1.71",
-        "status": "pending"
-    },
     "795965": {
         "url": "https://www.vlr.gg/795965/murash-gaming-vs-qt-dig-vct-2027-pacific-kickoff-japan-qualifier-ubf",
         "team1": "Murash Gaming",
@@ -93,14 +77,6 @@
         "team2": "Victory No Limits Gaming",
         "team1_odds": "1.71",
         "team2_odds": "1.99",
-        "status": "pending"
-    },
-    "797266": {
-        "url": "https://www.vlr.gg/797266/fnatic-vs-bilibili-gaming-shanghai-esports-masters-2026-playoffs-gf",
-        "team1": "FNATIC",
-        "team2": "Bilibili Gaming",
-        "team1_odds": "1.46",
-        "team2_odds": "2.56",
         "status": "pending"
     },
     "792055": {
