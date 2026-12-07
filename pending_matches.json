@@ -71,14 +71,6 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "798084": {
-        "url": "https://www.vlr.gg/798084/godx-vs-oasis-gaming-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
-        "team1": "GODX",
-        "team2": "Oasis Gaming",
-        "team1_odds": "2.10",
-        "team2_odds": "1.65",
-        "status": "pending"
-    },
     "798085": {
         "url": "https://www.vlr.gg/798085/fancy-united-esports-vs-m-m-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
         "team1": "Fancy United Esports",
@@ -93,6 +85,22 @@
         "team2": "Sharper Esports",
         "team1_odds": "2.52",
         "team2_odds": "1.46",
+        "status": "pending"
+    },
+    "798087": {
+        "url": "https://www.vlr.gg/798087/xipto-esports-vs-oasis-gaming-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubsf",
+        "team1": "Xipto Esports",
+        "team2": "Oasis Gaming",
+        "team1_odds": "1.75",
+        "team2_odds": "1.97",
+        "status": "pending"
+    },
+    "798091": {
+        "url": "https://www.vlr.gg/798091/team-secret-x-boom-vs-godx-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr1",
+        "team1": "Team Secret x BOOM",
+        "team2": "GODX",
+        "team1_odds": "1.75",
+        "team2_odds": "1.93",
         "status": "pending"
     }
 }
