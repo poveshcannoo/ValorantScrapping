@@ -71,28 +71,28 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "793742": {
-        "url": "https://www.vlr.gg/793742/yfp-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-gf",
-        "team1": "YFP",
-        "team2": "Shopify Rebellion Black",
-        "team1_odds": "2.04",
-        "team2_odds": "1.70",
-        "status": "pending"
-    },
-    "798083": {
-        "url": "https://www.vlr.gg/798083/boom-team-secret-vs-xipto-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
-        "team1": "BOOM Team Secret",
-        "team2": "Xipto Esports",
-        "team1_odds": "1.22",
-        "team2_odds": "3.76",
-        "status": "pending"
-    },
     "798084": {
         "url": "https://www.vlr.gg/798084/godx-vs-oasis-gaming-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
         "team1": "GODX",
         "team2": "Oasis Gaming",
         "team1_odds": "2.10",
         "team2_odds": "1.65",
+        "status": "pending"
+    },
+    "798085": {
+        "url": "https://www.vlr.gg/798085/fancy-united-esports-vs-m-m-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
+        "team1": "Fancy United Esports",
+        "team2": "M&M",
+        "team1_odds": "1.38",
+        "team2_odds": "2.79",
+        "status": "pending"
+    },
+    "798086": {
+        "url": "https://www.vlr.gg/798086/jade-lions-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
+        "team1": "Jade Lions",
+        "team2": "Sharper Esports",
+        "team1_odds": "2.52",
+        "team2_odds": "1.46",
         "status": "pending"
     }
 }
