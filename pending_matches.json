@@ -55,14 +55,6 @@
         "team2_odds": "1.50",
         "status": "pending"
     },
-    "792551": {
-        "url": "https://www.vlr.gg/792551/mix-my-miks-vs-no-org-no-problem-vct-2027-emea-kickoff-mena-qualifier-playoffs-gf",
-        "team1": "Mix My Miks",
-        "team2": "No Org No Problem",
-        "team1_odds": "1.98",
-        "team2_odds": "1.74",
-        "status": "pending"
-    },
     "797688": {
         "url": "https://www.vlr.gg/797688/any-questions-gaming-vs-unsettled-resentment-china-national-tournament-season-7-finals-sf",
         "team1": "Any Questions Gaming",
@@ -79,28 +71,12 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "792055": {
-        "url": "https://www.vlr.gg/792055/2game-esports-vs-elevate-vct-2027-america-kickoff-brazil-qualifier-playoffs-gf",
-        "team1": "2Game Esports",
-        "team2": "ELEVATE",
-        "team1_odds": "1.20",
-        "team2_odds": "3.79",
-        "status": "pending"
-    },
     "793742": {
         "url": "https://www.vlr.gg/793742/yfp-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-gf",
         "team1": "YFP",
         "team2": "Shopify Rebellion Black",
         "team1_odds": "2.04",
         "team2_odds": "1.70",
-        "status": "pending"
-    },
-    "794844": {
-        "url": "https://www.vlr.gg/794844/9z-globant-vs-el-legado-vct-2027-america-kickoff-latam-south-qualifier-playoffs-gf",
-        "team1": "9z Globant",
-        "team2": "EL LEGADO",
-        "team1_odds": "1.45",
-        "team2_odds": "2.46",
         "status": "pending"
     },
     "798083": {
