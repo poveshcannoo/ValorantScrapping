@@ -71,30 +71,6 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "798091": {
-        "url": "https://www.vlr.gg/798091/team-secret-x-boom-vs-godx-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr1",
-        "team1": "Team Secret x BOOM",
-        "team2": "GODX",
-        "team1_odds": "1.75",
-        "team2_odds": "1.93",
-        "status": "pending"
-    },
-    "798088": {
-        "url": "https://www.vlr.gg/798088/fancy-united-esports-vs-jade-lions-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubsf",
-        "team1": "Fancy United Esports",
-        "team2": "Jade Lions",
-        "team1_odds": "1.68",
-        "team2_odds": "2.05",
-        "status": "pending"
-    },
-    "798092": {
-        "url": "https://www.vlr.gg/798092/m-m-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr1",
-        "team1": "M&M",
-        "team2": "Sharper Esports",
-        "team1_odds": "4.02",
-        "team2_odds": "1.20",
-        "status": "pending"
-    },
     "797972": {
         "url": "https://www.vlr.gg/797972/leviat-n-vs-trace-esports-radiant-international-invitational-2026-main-event-sf",
         "team1": "LEVIAT\u00c1N",
@@ -109,6 +85,30 @@
         "team2": "Team Vitality",
         "team1_odds": "3.53",
         "team2_odds": "1.25",
+        "status": "pending"
+    },
+    "798093": {
+        "url": "https://www.vlr.gg/798093/jade-lions-vs-godx-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr2",
+        "team1": "Jade Lions",
+        "team2": "GODX",
+        "team1_odds": "1.82",
+        "team2_odds": "1.88",
+        "status": "pending"
+    },
+    "798094": {
+        "url": "https://www.vlr.gg/798094/oasis-gaming-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr2",
+        "team1": "Oasis Gaming",
+        "team2": "Sharper Esports",
+        "team1_odds": "2.37",
+        "team2_odds": "1.52",
+        "status": "pending"
+    },
+    "798089": {
+        "url": "https://www.vlr.gg/798089/xipto-esports-vs-fancy-united-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubf",
+        "team1": "Xipto Esports",
+        "team2": "Fancy United Esports",
+        "team1_odds": "1.89",
+        "team2_odds": "1.80",
         "status": "pending"
     }
 }
