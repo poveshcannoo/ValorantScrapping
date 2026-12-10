@@ -110,5 +110,77 @@
         "team1_odds": "1.89",
         "team2_odds": "1.80",
         "status": "pending"
+    },
+    "799353": {
+        "url": "https://www.vlr.gg/799353/yfp-vs-g2-esports-red-bull-home-ground-2026-d1",
+        "team1": "YFP",
+        "team2": "G2 Esports",
+        "team1_odds": "3.29",
+        "team2_odds": "1.30",
+        "status": "pending"
+    },
+    "799358": {
+        "url": "https://www.vlr.gg/799358/loud-vs-sentinels-red-bull-home-ground-2026-d1",
+        "team1": "LOUD",
+        "team2": "Sentinels",
+        "team1_odds": "2.23",
+        "team2_odds": "1.60",
+        "status": "pending"
+    },
+    "799359": {
+        "url": "https://www.vlr.gg/799359/shopify-rebellion-black-vs-100-thieves-red-bull-home-ground-2026-d1",
+        "team1": "Shopify Rebellion Black",
+        "team2": "100 Thieves",
+        "team1_odds": "3.73",
+        "team2_odds": "1.24",
+        "status": "pending"
+    },
+    "799354": {
+        "url": "https://www.vlr.gg/799354/envy-vs-fnatic-red-bull-home-ground-2026-d1",
+        "team1": "ENVY",
+        "team2": "FNATIC",
+        "team1_odds": "2.46",
+        "team2_odds": "1.50",
+        "status": "pending"
+    },
+    "799360": {
+        "url": "https://www.vlr.gg/799360/zeta-division-vs-sentinels-red-bull-home-ground-2026-d1",
+        "team1": "ZETA DIVISION",
+        "team2": "Sentinels",
+        "team1_odds": "2.74",
+        "team2_odds": "1.40",
+        "status": "pending"
+    },
+    "799355": {
+        "url": "https://www.vlr.gg/799355/t1-vs-g2-esports-red-bull-home-ground-2026-d1",
+        "team1": "T1",
+        "team2": "G2 Esports",
+        "team1_odds": "2.00",
+        "team2_odds": "1.74",
+        "status": "pending"
+    },
+    "799356": {
+        "url": "https://www.vlr.gg/799356/yfp-vs-fnatic-red-bull-home-ground-2026-d1",
+        "team1": "YFP",
+        "team2": "FNATIC",
+        "team1_odds": "3.17",
+        "team2_odds": "1.32",
+        "status": "pending"
+    },
+    "799357": {
+        "url": "https://www.vlr.gg/799357/envy-vs-t1-red-bull-home-ground-2026-d1",
+        "team1": "ENVY",
+        "team2": "T1",
+        "team1_odds": "2.75",
+        "team2_odds": "1.41",
+        "status": "pending"
+    },
+    "799362": {
+        "url": "https://www.vlr.gg/799362/shopify-rebellion-black-vs-zeta-division-red-bull-home-ground-2026-d1",
+        "team1": "Shopify Rebellion Black",
+        "team2": "ZETA DIVISION",
+        "team1_odds": "1.75",
+        "team2_odds": "1.99",
+        "status": "pending"
     }
 }
