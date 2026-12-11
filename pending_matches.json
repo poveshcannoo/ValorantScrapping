@@ -47,14 +47,6 @@
         "team2_odds": "2.97",
         "status": "pending"
     },
-    "795965": {
-        "url": "https://www.vlr.gg/795965/murash-gaming-vs-qt-dig-vct-2027-pacific-kickoff-japan-qualifier-ubf",
-        "team1": "Murash Gaming",
-        "team2": "QT DIG\u221e",
-        "team1_odds": "2.39",
-        "team2_odds": "1.50",
-        "status": "pending"
-    },
     "797688": {
         "url": "https://www.vlr.gg/797688/any-questions-gaming-vs-unsettled-resentment-china-national-tournament-season-7-finals-sf",
         "team1": "Any Questions Gaming",
@@ -71,68 +63,116 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "797973": {
-        "url": "https://www.vlr.gg/797973/all-gamers-vs-team-vitality-radiant-international-invitational-2026-main-event-sf",
-        "team1": "All Gamers",
-        "team2": "Team Vitality",
-        "team1_odds": "3.53",
-        "team2_odds": "1.25",
-        "status": "pending"
-    },
-    "798089": {
-        "url": "https://www.vlr.gg/798089/xipto-esports-vs-fancy-united-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubf",
-        "team1": "Xipto Esports",
-        "team2": "Fancy United Esports",
-        "team1_odds": "1.89",
-        "team2_odds": "1.80",
-        "status": "pending"
-    },
-    "799355": {
-        "url": "https://www.vlr.gg/799355/t1-vs-g2-esports-red-bull-home-ground-2026-d1",
-        "team1": "T1",
+    "799364": {
+        "url": "https://www.vlr.gg/799364/fnatic-vs-g2-esports-red-bull-home-ground-2026-d2",
+        "team1": "FNATIC",
         "team2": "G2 Esports",
-        "team1_odds": "2.00",
-        "team2_odds": "1.74",
+        "team1_odds": "2.52",
+        "team2_odds": "1.48",
         "status": "pending"
     },
-    "799356": {
-        "url": "https://www.vlr.gg/799356/yfp-vs-fnatic-red-bull-home-ground-2026-d1",
-        "team1": "YFP",
-        "team2": "FNATIC",
-        "team1_odds": "3.17",
-        "team2_odds": "1.32",
-        "status": "pending"
-    },
-    "799357": {
-        "url": "https://www.vlr.gg/799357/envy-vs-t1-red-bull-home-ground-2026-d1",
+    "799365": {
+        "url": "https://www.vlr.gg/799365/envy-vs-yfp-red-bull-home-ground-2026-d2",
         "team1": "ENVY",
-        "team2": "T1",
-        "team1_odds": "2.75",
-        "team2_odds": "1.41",
+        "team2": "YFP",
+        "team1_odds": "1.52",
+        "team2_odds": "2.41",
         "status": "pending"
     },
-    "799362": {
-        "url": "https://www.vlr.gg/799362/shopify-rebellion-black-vs-zeta-division-red-bull-home-ground-2026-d1",
+    "799369": {
+        "url": "https://www.vlr.gg/799369/shopify-rebellion-black-vs-loud-red-bull-home-ground-2026-d2",
         "team1": "Shopify Rebellion Black",
-        "team2": "ZETA DIVISION",
-        "team1_odds": "1.75",
-        "team2_odds": "1.99",
+        "team2": "LOUD",
+        "team1_odds": "2.40",
+        "team2_odds": "1.53",
         "status": "pending"
     },
-    "799361": {
-        "url": "https://www.vlr.gg/799361/loud-vs-100-thieves-red-bull-home-ground-2026-d1",
-        "team1": "LOUD",
-        "team2": "100 Thieves",
+    "799366": {
+        "url": "https://www.vlr.gg/799366/t1-vs-fnatic-red-bull-home-ground-2026-d2",
+        "team1": "T1",
+        "team2": "FNATIC",
+        "team1_odds": "2.31",
+        "team2_odds": "1.56",
+        "status": "pending"
+    },
+    "799370": {
+        "url": "https://www.vlr.gg/799370/100-thieves-vs-sentinels-red-bull-home-ground-2026-d2",
+        "team1": "100 Thieves",
+        "team2": "Sentinels",
+        "team1_odds": "1.55",
+        "team2_odds": "2.34",
+        "status": "pending"
+    },
+    "799367": {
+        "url": "https://www.vlr.gg/799367/envy-vs-g2-esports-red-bull-home-ground-2026-d2",
+        "team1": "ENVY",
+        "team2": "G2 Esports",
         "team1_odds": "2.82",
         "team2_odds": "1.40",
         "status": "pending"
     },
-    "798095": {
-        "url": "https://www.vlr.gg/798095/godx-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr3",
-        "team1": "GODX",
+    "799371": {
+        "url": "https://www.vlr.gg/799371/zeta-division-vs-loud-red-bull-home-ground-2026-d2",
+        "team1": "ZETA DIVISION",
+        "team2": "LOUD",
+        "team1_odds": "2.50",
+        "team2_odds": "1.48",
+        "status": "pending"
+    },
+    "799372": {
+        "url": "https://www.vlr.gg/799372/shopify-rebellion-black-vs-sentinels-red-bull-home-ground-2026-d2",
+        "team1": "Shopify Rebellion Black",
+        "team2": "Sentinels",
+        "team1_odds": "2.60",
+        "team2_odds": "1.46",
+        "status": "pending"
+    },
+    "799368": {
+        "url": "https://www.vlr.gg/799368/t1-vs-yfp-red-bull-home-ground-2026-d2",
+        "team1": "T1",
+        "team2": "YFP",
+        "team1_odds": "1.48",
+        "team2_odds": "2.56",
+        "status": "pending"
+    },
+    "799373": {
+        "url": "https://www.vlr.gg/799373/zeta-division-vs-100-thieves-red-bull-home-ground-2026-d2",
+        "team1": "ZETA DIVISION",
+        "team2": "100 Thieves",
+        "team1_odds": "2.90",
+        "team2_odds": "1.38",
+        "status": "pending"
+    },
+    "795966": {
+        "url": "https://www.vlr.gg/795966/qt-dig-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-gf",
+        "team1": "QT DIG\u221e",
+        "team2": "Murash Gaming",
+        "team1_odds": "1.56",
+        "team2_odds": "2.27",
+        "status": "pending"
+    },
+    "798096": {
+        "url": "https://www.vlr.gg/798096/fancy-united-esports-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lbf",
+        "team1": "Fancy United Esports",
         "team2": "Sharper Esports",
-        "team1_odds": "2.34",
-        "team2_odds": "1.53",
+        "team1_odds": "2.32",
+        "team2_odds": "1.52",
+        "status": "pending"
+    },
+    "797974": {
+        "url": "https://www.vlr.gg/797974/leviat-n-vs-all-gamers-radiant-international-invitational-2026-main-event-gf",
+        "team1": "LEVIAT\u00c1N",
+        "team2": "All Gamers",
+        "team1_odds": "1.20",
+        "team2_odds": "3.93",
+        "status": "pending"
+    },
+    "798650": {
+        "url": "https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027-america-kickoff-latam-final-gf",
+        "team1": "9z Globant",
+        "team2": "LEONES",
+        "team1_odds": "1.45",
+        "team2_odds": "2.51",
         "status": "pending"
     }
 }
