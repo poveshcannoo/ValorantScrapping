@@ -63,94 +63,6 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "799364": {
-        "url": "https://www.vlr.gg/799364/fnatic-vs-g2-esports-red-bull-home-ground-2026-d2",
-        "team1": "FNATIC",
-        "team2": "G2 Esports",
-        "team1_odds": "2.52",
-        "team2_odds": "1.48",
-        "status": "pending"
-    },
-    "799365": {
-        "url": "https://www.vlr.gg/799365/envy-vs-yfp-red-bull-home-ground-2026-d2",
-        "team1": "ENVY",
-        "team2": "YFP",
-        "team1_odds": "1.52",
-        "team2_odds": "2.41",
-        "status": "pending"
-    },
-    "799369": {
-        "url": "https://www.vlr.gg/799369/shopify-rebellion-black-vs-loud-red-bull-home-ground-2026-d2",
-        "team1": "Shopify Rebellion Black",
-        "team2": "LOUD",
-        "team1_odds": "2.40",
-        "team2_odds": "1.53",
-        "status": "pending"
-    },
-    "799366": {
-        "url": "https://www.vlr.gg/799366/t1-vs-fnatic-red-bull-home-ground-2026-d2",
-        "team1": "T1",
-        "team2": "FNATIC",
-        "team1_odds": "2.31",
-        "team2_odds": "1.56",
-        "status": "pending"
-    },
-    "799370": {
-        "url": "https://www.vlr.gg/799370/100-thieves-vs-sentinels-red-bull-home-ground-2026-d2",
-        "team1": "100 Thieves",
-        "team2": "Sentinels",
-        "team1_odds": "1.55",
-        "team2_odds": "2.34",
-        "status": "pending"
-    },
-    "799367": {
-        "url": "https://www.vlr.gg/799367/envy-vs-g2-esports-red-bull-home-ground-2026-d2",
-        "team1": "ENVY",
-        "team2": "G2 Esports",
-        "team1_odds": "2.82",
-        "team2_odds": "1.40",
-        "status": "pending"
-    },
-    "799371": {
-        "url": "https://www.vlr.gg/799371/zeta-division-vs-loud-red-bull-home-ground-2026-d2",
-        "team1": "ZETA DIVISION",
-        "team2": "LOUD",
-        "team1_odds": "2.50",
-        "team2_odds": "1.48",
-        "status": "pending"
-    },
-    "799372": {
-        "url": "https://www.vlr.gg/799372/shopify-rebellion-black-vs-sentinels-red-bull-home-ground-2026-d2",
-        "team1": "Shopify Rebellion Black",
-        "team2": "Sentinels",
-        "team1_odds": "2.60",
-        "team2_odds": "1.46",
-        "status": "pending"
-    },
-    "799368": {
-        "url": "https://www.vlr.gg/799368/t1-vs-yfp-red-bull-home-ground-2026-d2",
-        "team1": "T1",
-        "team2": "YFP",
-        "team1_odds": "1.48",
-        "team2_odds": "2.56",
-        "status": "pending"
-    },
-    "799373": {
-        "url": "https://www.vlr.gg/799373/zeta-division-vs-100-thieves-red-bull-home-ground-2026-d2",
-        "team1": "ZETA DIVISION",
-        "team2": "100 Thieves",
-        "team1_odds": "2.90",
-        "team2_odds": "1.38",
-        "status": "pending"
-    },
-    "795966": {
-        "url": "https://www.vlr.gg/795966/qt-dig-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-gf",
-        "team1": "QT DIG\u221e",
-        "team2": "Murash Gaming",
-        "team1_odds": "1.56",
-        "team2_odds": "2.27",
-        "status": "pending"
-    },
     "798096": {
         "url": "https://www.vlr.gg/798096/fancy-united-esports-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lbf",
         "team1": "Fancy United Esports",
@@ -173,6 +85,38 @@
         "team2": "LEONES",
         "team1_odds": "1.45",
         "team2_odds": "2.51",
+        "status": "pending"
+    },
+    "799375": {
+        "url": "https://www.vlr.gg/799375/loud-vs-envy-red-bull-home-ground-2026-qf",
+        "team1": "LOUD",
+        "team2": "ENVY",
+        "team1_odds": "1.53",
+        "team2_odds": "2.37",
+        "status": "pending"
+    },
+    "799376": {
+        "url": "https://www.vlr.gg/799376/g2-esports-vs-zeta-division-red-bull-home-ground-2026-qf",
+        "team1": "G2 Esports",
+        "team2": "ZETA DIVISION",
+        "team1_odds": "1.48",
+        "team2_odds": "2.49",
+        "status": "pending"
+    },
+    "800253": {
+        "url": "https://www.vlr.gg/800253/bbl-esports-vs-gentle-mates-project-blender-2026-qf",
+        "team1": "BBL Esports",
+        "team2": "Gentle Mates",
+        "team1_odds": "1.71",
+        "team2_odds": "2.04",
+        "status": "pending"
+    },
+    "799230": {
+        "url": "https://www.vlr.gg/799230/gen-g-vs-qt-dig-gwangju-esports-series-asia-2026-d1",
+        "team1": "Gen.G",
+        "team2": "QT DIG\u221e",
+        "team1_odds": "1.31",
+        "team2_odds": "3.25",
         "status": "pending"
     }
 }
