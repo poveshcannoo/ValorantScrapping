@@ -87,20 +87,44 @@
         "team2_odds": "3.25",
         "status": "pending"
     },
-    "799377": {
-        "url": "https://www.vlr.gg/799377/fnatic-vs-loud-red-bull-home-ground-2026-sf",
+    "799379": {
+        "url": "https://www.vlr.gg/799379/fnatic-vs-g2-esports-red-bull-home-ground-2026-gf",
         "team1": "FNATIC",
-        "team2": "LOUD",
-        "team1_odds": "1.79",
+        "team2": "G2 Esports",
+        "team1_odds": "1.73",
+        "team2_odds": "2.01",
+        "status": "pending"
+    },
+    "800255": {
+        "url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf",
+        "team1": "FUT Esports",
+        "team2": "Aurora Gaming",
+        "team1_odds": "1.29",
+        "team2_odds": "3.29",
+        "status": "pending"
+    },
+    "799229": {
+        "url": "https://www.vlr.gg/799229/nongshim-redforce-vs-rex-regum-qeon-gwangju-esports-series-asia-2026-d1",
+        "team1": "Nongshim RedForce",
+        "team2": "Rex Regum Qeon",
+        "team1_odds": "1.74",
         "team2_odds": "1.96",
         "status": "pending"
     },
-    "798090": {
-        "url": "https://www.vlr.gg/798090/xipto-esports-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-gf",
-        "team1": "Xipto Esports",
-        "team2": "Sharper Esports",
-        "team1_odds": "1.86",
-        "team2_odds": "1.84",
+    "799231": {
+        "url": "https://www.vlr.gg/799231/gen-g-vs-rex-regum-qeon-gwangju-esports-series-asia-2026-d2",
+        "team1": "Gen.G",
+        "team2": "Rex Regum Qeon",
+        "team1_odds": "2.20",
+        "team2_odds": "1.62",
+        "status": "pending"
+    },
+    "799232": {
+        "url": "https://www.vlr.gg/799232/nongshim-redforce-vs-qt-dig-gwangju-esports-series-asia-2026-d2",
+        "team1": "Nongshim RedForce",
+        "team2": "QT DIG\u221e",
+        "team1_odds": "1.23",
+        "team2_odds": "3.68",
         "status": "pending"
     }
 }
