@@ -118,5 +118,21 @@
         "team1_odds": "1.23",
         "team2_odds": "3.68",
         "status": "pending"
+    },
+    "802295": {
+        "url": "https://www.vlr.gg/802295/bbl-esports-vs-peaky-tesfed-turkish-cup-2026-main-event-opening-b",
+        "team1": "BBL Esports",
+        "team2": "PEAKY",
+        "team1_odds": "1.05",
+        "team2_odds": "7.80",
+        "status": "pending"
+    },
+    "802296": {
+        "url": "https://www.vlr.gg/802296/eternal-fire-vs-boston-nine-tesfed-turkish-cup-2026-main-event-opening-b",
+        "team1": "Eternal Fire",
+        "team2": "Boston Nine",
+        "team1_odds": "1.13",
+        "team2_odds": "4.97",
+        "status": "pending"
     }
 }
