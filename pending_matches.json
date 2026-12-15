@@ -134,5 +134,21 @@
         "team1_odds": "1.13",
         "team2_odds": "4.97",
         "status": "pending"
+    },
+    "802294": {
+        "url": "https://www.vlr.gg/802294/pcific-esports-vs-fire-flux-esports-tesfed-turkish-cup-2026-main-event-decider-a",
+        "team1": "PCIFIC Esports",
+        "team2": "Fire Flux Esports",
+        "team1_odds": "1.57",
+        "team2_odds": "2.22",
+        "status": "pending"
+    },
+    "799041": {
+        "url": "https://www.vlr.gg/799041/yfp-vs-elevate-vct-2027-america-kickoff-last-chance-qualifier-rr",
+        "team1": "YFP",
+        "team2": "ELEVATE",
+        "team1_odds": "1.21",
+        "team2_odds": "3.68",
+        "status": "pending"
     }
 }
