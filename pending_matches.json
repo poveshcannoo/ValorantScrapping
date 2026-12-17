@@ -63,14 +63,6 @@
         "team2_odds": "1.99",
         "status": "pending"
     },
-    "798650": {
-        "url": "https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027-america-kickoff-latam-final-gf",
-        "team1": "9z Globant",
-        "team2": "LEONES",
-        "team1_odds": "1.45",
-        "team2_odds": "2.51",
-        "status": "pending"
-    },
     "800253": {
         "url": "https://www.vlr.gg/800253/bbl-esports-vs-gentle-mates-project-blender-2026-qf",
         "team1": "BBL Esports",
@@ -119,14 +111,6 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "802294": {
-        "url": "https://www.vlr.gg/802294/pcific-esports-vs-fire-flux-esports-tesfed-turkish-cup-2026-main-event-decider-a",
-        "team1": "PCIFIC Esports",
-        "team2": "Fire Flux Esports",
-        "team1_odds": "1.57",
-        "team2_odds": "2.22",
-        "status": "pending"
-    },
     "799041": {
         "url": "https://www.vlr.gg/799041/yfp-vs-elevate-vct-2027-america-kickoff-last-chance-qualifier-rr",
         "team1": "YFP",
@@ -135,12 +119,12 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "802299": {
-        "url": "https://www.vlr.gg/802299/eternal-fire-vs-boston-nine-tesfed-turkish-cup-2026-main-event-decider-b",
-        "team1": "Eternal Fire",
-        "team2": "Boston Nine",
-        "team1_odds": "1.12",
-        "team2_odds": "5.20",
+    "801734": {
+        "url": "https://www.vlr.gg/801734/kryon-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubsf",
+        "team1": "Kryon Esports",
+        "team2": "MeatZn",
+        "team1_odds": "2.14",
+        "team2_odds": "1.63",
         "status": "pending"
     }
 }
