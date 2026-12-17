@@ -119,12 +119,52 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "801734": {
-        "url": "https://www.vlr.gg/801734/kryon-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubsf",
-        "team1": "Kryon Esports",
-        "team2": "MeatZn",
-        "team1_odds": "2.14",
+    "802307": {
+        "url": "https://www.vlr.gg/802307/fut-esports-vs-eternal-fire-tesfed-turkish-cup-2026-main-event-ubsf",
+        "team1": "FUT Esports",
+        "team2": "Eternal Fire",
+        "team1_odds": "1.35",
+        "team2_odds": "2.97",
+        "status": "pending"
+    },
+    "802308": {
+        "url": "https://www.vlr.gg/802308/bbl-esports-vs-pcific-esports-tesfed-turkish-cup-2026-main-event-ubsf",
+        "team1": "BBL Esports",
+        "team2": "PCIFIC Esports",
+        "team1_odds": "1.14",
+        "team2_odds": "4.70",
+        "status": "pending"
+    },
+    "799042": {
+        "url": "https://www.vlr.gg/799042/leones-vs-yfp-vct-2027-america-kickoff-last-chance-qualifier-rr",
+        "team1": "LEONES",
+        "team2": "YFP",
+        "team1_odds": "3.30",
+        "team2_odds": "1.31",
+        "status": "pending"
+    },
+    "799043": {
+        "url": "https://www.vlr.gg/799043/leones-vs-elevate-vct-2027-america-kickoff-last-chance-qualifier-rr",
+        "team1": "LEONES",
+        "team2": "ELEVATE",
+        "team1_odds": "2.13",
         "team2_odds": "1.63",
+        "status": "pending"
+    },
+    "801735": {
+        "url": "https://www.vlr.gg/801735/sharper-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubf",
+        "team1": "Sharper Esports",
+        "team2": "MeatZn",
+        "team1_odds": "1.18",
+        "team2_odds": "4.12",
+        "status": "pending"
+    },
+    "800252": {
+        "url": "https://www.vlr.gg/800252/cgn-esports-vs-team-liquid-project-blender-2026-qf",
+        "team1": "CGN Esports",
+        "team2": "Team Liquid",
+        "team1_odds": "2.95",
+        "team2_odds": "1.36",
         "status": "pending"
     }
 }
