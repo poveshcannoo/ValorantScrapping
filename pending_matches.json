@@ -111,22 +111,6 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "799041": {
-        "url": "https://www.vlr.gg/799041/yfp-vs-elevate-vct-2027-america-kickoff-last-chance-qualifier-rr",
-        "team1": "YFP",
-        "team2": "ELEVATE",
-        "team1_odds": "1.21",
-        "team2_odds": "3.68",
-        "status": "pending"
-    },
-    "802308": {
-        "url": "https://www.vlr.gg/802308/bbl-esports-vs-pcific-esports-tesfed-turkish-cup-2026-main-event-ubsf",
-        "team1": "BBL Esports",
-        "team2": "PCIFIC Esports",
-        "team1_odds": "1.14",
-        "team2_odds": "4.70",
-        "status": "pending"
-    },
     "799042": {
         "url": "https://www.vlr.gg/799042/leones-vs-yfp-vct-2027-america-kickoff-last-chance-qualifier-rr",
         "team1": "LEONES",
@@ -157,6 +141,14 @@
         "team2": "Team Liquid",
         "team1_odds": "2.95",
         "team2_odds": "1.36",
+        "status": "pending"
+    },
+    "800254": {
+        "url": "https://www.vlr.gg/800254/eintracht-frankfurt-vs-mandatory-project-blender-2026-qf",
+        "team1": "Eintracht Frankfurt",
+        "team2": "Mandatory",
+        "team1_odds": "1.98",
+        "team2_odds": "1.76",
         "status": "pending"
     }
 }
