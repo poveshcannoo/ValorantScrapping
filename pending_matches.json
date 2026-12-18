@@ -79,14 +79,6 @@
         "team2_odds": "3.25",
         "status": "pending"
     },
-    "800255": {
-        "url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf",
-        "team1": "FUT Esports",
-        "team2": "Aurora Gaming",
-        "team1_odds": "1.29",
-        "team2_odds": "3.29",
-        "status": "pending"
-    },
     "799229": {
         "url": "https://www.vlr.gg/799229/nongshim-redforce-vs-rex-regum-qeon-gwangju-esports-series-asia-2026-d1",
         "team1": "Nongshim RedForce",
@@ -111,14 +103,6 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "801735": {
-        "url": "https://www.vlr.gg/801735/sharper-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubf",
-        "team1": "Sharper Esports",
-        "team2": "MeatZn",
-        "team1_odds": "1.18",
-        "team2_odds": "4.12",
-        "status": "pending"
-    },
     "800252": {
         "url": "https://www.vlr.gg/800252/cgn-esports-vs-team-liquid-project-blender-2026-qf",
         "team1": "CGN Esports",
@@ -141,6 +125,30 @@
         "team2": "LEONES",
         "team1_odds": "1.30",
         "team2_odds": "3.15",
+        "status": "pending"
+    },
+    "801738": {
+        "url": "https://www.vlr.gg/801738/sharper-esports-vs-kryon-esports-vct-2027-pacific-kickoff-last-chance-lbf",
+        "team1": "Sharper Esports",
+        "team2": "Kryon Esports",
+        "team1_odds": "1.17",
+        "team2_odds": "4.47",
+        "status": "pending"
+    },
+    "802309": {
+        "url": "https://www.vlr.gg/802309/fut-esports-vs-bbl-esports-tesfed-turkish-cup-2026-main-event-ubf",
+        "team1": "FUT Esports",
+        "team2": "BBL Esports",
+        "team1_odds": "1.91",
+        "team2_odds": "1.79",
+        "status": "pending"
+    },
+    "802311": {
+        "url": "https://www.vlr.gg/802311/eternal-fire-vs-pcific-esports-tesfed-turkish-cup-2026-main-event-lr1",
+        "team1": "Eternal Fire",
+        "team2": "PCIFIC Esports",
+        "team1_odds": "1.20",
+        "team2_odds": "3.98",
         "status": "pending"
     }
 }
