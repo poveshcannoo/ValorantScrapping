@@ -111,14 +111,6 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "799043": {
-        "url": "https://www.vlr.gg/799043/leones-vs-elevate-vct-2027-america-kickoff-last-chance-qualifier-rr",
-        "team1": "LEONES",
-        "team2": "ELEVATE",
-        "team1_odds": "2.13",
-        "team2_odds": "1.63",
-        "status": "pending"
-    },
     "801735": {
         "url": "https://www.vlr.gg/801735/sharper-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubf",
         "team1": "Sharper Esports",
@@ -141,6 +133,14 @@
         "team2": "Mandatory",
         "team1_odds": "1.98",
         "team2_odds": "1.76",
+        "status": "pending"
+    },
+    "799044": {
+        "url": "https://www.vlr.gg/799044/yfp-vs-leones-vct-2027-america-kickoff-last-chance-qualifier-gf",
+        "team1": "YFP",
+        "team2": "LEONES",
+        "team1_odds": "1.30",
+        "team2_odds": "3.15",
         "status": "pending"
     }
 }
