@@ -103,22 +103,6 @@
         "team2_odds": "3.68",
         "status": "pending"
     },
-    "800252": {
-        "url": "https://www.vlr.gg/800252/cgn-esports-vs-team-liquid-project-blender-2026-qf",
-        "team1": "CGN Esports",
-        "team2": "Team Liquid",
-        "team1_odds": "2.95",
-        "team2_odds": "1.36",
-        "status": "pending"
-    },
-    "800254": {
-        "url": "https://www.vlr.gg/800254/eintracht-frankfurt-vs-mandatory-project-blender-2026-qf",
-        "team1": "Eintracht Frankfurt",
-        "team2": "Mandatory",
-        "team1_odds": "1.98",
-        "team2_odds": "1.76",
-        "status": "pending"
-    },
     "799044": {
         "url": "https://www.vlr.gg/799044/yfp-vs-leones-vct-2027-america-kickoff-last-chance-qualifier-gf",
         "team1": "YFP",
@@ -149,6 +133,14 @@
         "team2": "PCIFIC Esports",
         "team1_odds": "1.20",
         "team2_odds": "3.98",
+        "status": "pending"
+    },
+    "800257": {
+        "url": "https://www.vlr.gg/800257/eintracht-frankfurt-vs-fut-esports-project-blender-2026-sf",
+        "team1": "Eintracht Frankfurt",
+        "team2": "FUT Esports",
+        "team1_odds": "2.67",
+        "team2_odds": "1.42",
         "status": "pending"
     }
 }
