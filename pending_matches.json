@@ -63,12 +63,12 @@
         "team2_odds": "3.98",
         "status": "pending"
     },
-    "803556": {
-        "url": "https://www.vlr.gg/803556/sentinels-vs-fnatic-sen-city-classic-2026-sf",
-        "team1": "Sentinels",
+    "803557": {
+        "url": "https://www.vlr.gg/803557/100-thieves-vs-fnatic-sen-city-classic-2026-gf",
+        "team1": "100 Thieves",
         "team2": "FNATIC",
-        "team1_odds": "2.23",
-        "team2_odds": "1.60",
+        "team1_odds": "1.53",
+        "team2_odds": "2.36",
         "status": "pending"
     }
 }
