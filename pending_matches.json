@@ -46,13 +46,5 @@
         "team1_odds": "1.31",
         "team2_odds": "2.97",
         "status": "pending"
-    },
-    "802312": {
-        "url": "https://www.vlr.gg/802312/bbl-esports-vs-eternal-fire-tesfed-turkish-cup-2026-main-event-lbf",
-        "team1": "BBL Esports",
-        "team2": "Eternal Fire",
-        "team1_odds": "1.42",
-        "team2_odds": "2.63",
-        "status": "pending"
     }
 }
