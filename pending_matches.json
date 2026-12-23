@@ -46,5 +46,13 @@
         "team1_odds": "1.31",
         "team2_odds": "2.97",
         "status": "pending"
+    },
+    "802310": {
+        "url": "https://www.vlr.gg/802310/fut-esports-vs-eternal-fire-tesfed-turkish-cup-2026-main-event-gf",
+        "team1": "FUT Esports",
+        "team2": "Eternal Fire",
+        "team1_odds": "1.41",
+        "team2_odds": "2.68",
+        "status": "pending"
     }
 }
