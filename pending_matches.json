@@ -46,5 +46,21 @@
         "team1_odds": "1.31",
         "team2_odds": "2.97",
         "status": "pending"
+    },
+    "800951": {
+        "url": "https://www.vlr.gg/800951/qt-dig-vs-gen-g-vct-2027-pacific-kickoff-ur1",
+        "team1": "QT DIG\u221e",
+        "team2": "Gen.G",
+        "team1_odds": "3.50",
+        "team2_odds": "1.28",
+        "status": "pending"
+    },
+    "801942": {
+        "url": "https://www.vlr.gg/801942/shopify-rebellion-black-vs-sentinels-vct-2027-americas-kickoff-ur1",
+        "team1": "Shopify Rebellion Black",
+        "team2": "Sentinels",
+        "team1_odds": "3.10",
+        "team2_odds": "1.35",
+        "status": "pending"
     }
 }
