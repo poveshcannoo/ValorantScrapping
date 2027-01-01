@@ -62,5 +62,85 @@
         "team1_odds": "3.10",
         "team2_odds": "1.35",
         "status": "pending"
+    },
+    "800954": {
+        "url": "https://www.vlr.gg/800954/sharper-esports-vs-xipto-esports-vct-2027-pacific-kickoff-ur1",
+        "team1": "Sharper Esports",
+        "team2": "Xipto Esports",
+        "team1_odds": "2.73",
+        "team2_odds": "1.41",
+        "status": "pending"
+    },
+    "805804": {
+        "url": "https://www.vlr.gg/805804/nova-esports-vs-weibo-gaming-vct-2027-china-kickoff-ur1",
+        "team1": "Nova Esports",
+        "team2": "Weibo Gaming",
+        "team1_odds": "2.22",
+        "team2_odds": "1.63",
+        "status": "pending"
+    },
+    "805805": {
+        "url": "https://www.vlr.gg/805805/dragon-ranger-gaming-vs-a-team-vct-2027-china-kickoff-ur1",
+        "team1": "Dragon Ranger Gaming",
+        "team2": "A Team",
+        "team1_odds": "1.58",
+        "team2_odds": "2.32",
+        "status": "pending"
+    },
+    "801905": {
+        "url": "https://www.vlr.gg/801905/mix-my-miks-vs-gentle-mates-vct-2027-emea-kickoff-ur1",
+        "team1": "Mix My Miks",
+        "team2": "Gentle Mates",
+        "team1_odds": "7.50",
+        "team2_odds": "1.06",
+        "status": "pending"
+    },
+    "801906": {
+        "url": "https://www.vlr.gg/801906/mandatory-vs-galatasaray-esports-vct-2027-emea-kickoff-ur1",
+        "team1": "Mandatory",
+        "team2": "Galatasaray",
+        "team1_odds": "1.64",
+        "team2_odds": "2.15",
+        "status": "pending"
+    },
+    "801940": {
+        "url": "https://www.vlr.gg/801940/9z-globant-vs-2game-esports-vct-2027-americas-kickoff-ur1",
+        "team1": "9z Globant",
+        "team2": "2Game Esports",
+        "team1_odds": "2.04",
+        "team2_odds": "1.74",
+        "status": "pending"
+    },
+    "805806": {
+        "url": "https://www.vlr.gg/805806/trace-esports-vs-bilibili-gaming-vct-2027-china-kickoff-ur1",
+        "team1": "Trace Esports",
+        "team2": "Bilibili Gaming",
+        "team1_odds": "2.92",
+        "team2_odds": "1.39",
+        "status": "pending"
+    },
+    "805807": {
+        "url": "https://www.vlr.gg/805807/any-questions-gaming-vs-all-gamers-vct-2027-china-kickoff-ur1",
+        "team1": "Any Questions Gaming",
+        "team2": "All Gamers",
+        "team1_odds": "3.30",
+        "team2_odds": "1.31",
+        "status": "pending"
+    },
+    "801907": {
+        "url": "https://www.vlr.gg/801907/team-heretics-vs-bar-a-esports-vct-2027-emea-kickoff-ur1",
+        "team1": "Team Heretics",
+        "team2": "Bar\u00e7a eSports",
+        "team1_odds": "1.51",
+        "team2_odds": "2.41",
+        "status": "pending"
+    },
+    "801908": {
+        "url": "https://www.vlr.gg/801908/fnatic-vs-bbl-esports-vct-2027-emea-kickoff-ur1",
+        "team1": "FNATIC",
+        "team2": "BBL Esports",
+        "team1_odds": "1.33",
+        "team2_odds": "3.07",
+        "status": "pending"
     }
 }
