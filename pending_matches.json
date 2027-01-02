@@ -142,5 +142,21 @@
         "team1_odds": "1.33",
         "team2_odds": "3.07",
         "status": "pending"
+    },
+    "800952": {
+        "url": "https://www.vlr.gg/800952/zeta-division-vs-crazy-raccoon-vct-2027-pacific-kickoff-ur1",
+        "team1": "ZETA DIVISION",
+        "team2": "Crazy Raccoon",
+        "team1_odds": "1.80",
+        "team2_odds": "1.91",
+        "status": "pending"
+    },
+    "800953": {
+        "url": "https://www.vlr.gg/800953/rex-regum-qeon-vs-gam-esports-vct-2027-pacific-kickoff-ur1",
+        "team1": "Rex Regum Qeon",
+        "team2": "GAM Esports",
+        "team1_odds": "1.23",
+        "team2_odds": "3.81",
+        "status": "pending"
     }
 }
